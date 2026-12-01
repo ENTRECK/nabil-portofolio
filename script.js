@@ -32,6 +32,17 @@ const dialog=document.getElementById("projectDialog");
 document.querySelectorAll(".detail-link").forEach(btn=>btn.addEventListener("click",()=>{const d=details[btn.dataset.project];document.getElementById("dialogTitle").textContent=d.title;document.getElementById("dialogDescription").textContent=d.desc;document.getElementById("dialogProcess").textContent=d.process;document.getElementById("dialogStack").textContent=d.stack;document.getElementById("dialogRole").textContent=d.role;dialog.showModal();}));
 document.getElementById("dialogClose").addEventListener("click",()=>dialog.close());
 dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close();});
+const contactForm=document.getElementById("contactForm");
+contactForm.addEventListener("submit",event=>{
+  event.preventDefault();
+  const name=document.getElementById("contactName").value.trim();
+  const sender=document.getElementById("contactEmail").value.trim();
+  const message=document.getElementById("contactMessage").value.trim();
+  if(!name||!message)return;
+  const subject=encodeURIComponent("Pesan dari website — "+name);
+  const body=encodeURIComponent("Nama: "+name+"\\nEmail: "+(sender||"Tidak dicantumkan")+"\\n\\nPesan:\\n"+message);
+  window.location.href="mailto:nabilabdillah104@gmail.com?subject="+subject+"&body="+body;
+});
 const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target);}}),{threshold:.12});
 document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
 window.addEventListener("scroll",()=>{const max=document.documentElement.scrollHeight-innerHeight;document.getElementById("progress").style.width=(max>0?scrollY/max*100:0)+"%";});
