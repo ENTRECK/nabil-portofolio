@@ -398,3 +398,54 @@ button, .button, .filter, .detail-link, .icon-btn { touch-action:manipulation; }
   .level-track { flex:1; }
   .project-art { height:175px; }
 }
+
+
+/* ===== CONTACT: CREATIVE TWO-COLUMN LAYOUT ===== */
+.contact-section{padding:100px 0;background:radial-gradient(ellipse at 12% 15%,rgba(69,151,220,.17),transparent 36%),radial-gradient(ellipse at 88% 85%,rgba(143,113,239,.13),transparent 34%),var(--surface);position:relative;overflow:hidden}
+.contact-section::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.18;background-image:radial-gradient(var(--accent) 1px,transparent 1px);background-size:24px 24px;mask-image:linear-gradient(90deg,black,transparent 70%)}
+.contact-section::after{content:"N.";right:2vw;bottom:-.34em;font-size:clamp(13rem,30vw,29rem);color:color-mix(in srgb,var(--accent) 4%,transparent)}
+.contact-layout{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,.92fr) minmax(360px,1.08fr);align-items:center;gap:clamp(38px,7vw,90px)}
+.contact-copy{min-width:0}
+.contact-eyebrow{display:inline-flex;align-items:center;gap:9px;margin:24px 0 12px;padding:7px 11px;border:1px solid color-mix(in srgb,var(--accent) 32%,var(--line));border-radius:999px;color:var(--muted);font:500 .62rem "DM Mono",monospace;letter-spacing:.08em}
+.contact-eyebrow i{width:7px;height:7px;border-radius:50%;background:#57d6a0;box-shadow:0 0 12px #57d6a0}
+.contact-copy h2{font-size:clamp(2.8rem,5.4vw,5rem);line-height:1.08;letter-spacing:-.065em;margin:12px 0 22px}
+.contact-intro{max-width:480px;color:var(--muted);font-size:.92rem;line-height:1.85}
+.contact-email{display:inline-flex;align-items:center;gap:14px;margin-top:23px;padding:14px 17px;border:1px solid var(--line);border-radius:12px;background:color-mix(in srgb,var(--surface2) 72%,transparent);transition:.2s;max-width:100%}
+.contact-email:hover{border-color:var(--accent);transform:translateY(-2px)}
+.contact-icon{display:grid;place-items:center;width:38px;height:38px;flex:0 0 38px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:white;font-size:1.1rem}
+.contact-email small,.contact-email strong{display:block}
+.contact-email small{font: .58rem "DM Mono",monospace;letter-spacing:.1em;color:var(--muted);margin-bottom:3px}
+.contact-email strong{font-size:clamp(.72rem,1.2vw,.88rem);overflow-wrap:anywhere}
+.contact-social{display:flex;align-items:center;gap:20px;margin-top:28px}
+.contact-social>span{color:var(--muted);font-size:.59rem}
+.contact-social a{font-size:.8rem;font-weight:800;border-bottom:1px solid var(--line);padding-bottom:3px}
+.contact-social a span{color:var(--accent)}
+.contact-signature{margin-top:58px;color:color-mix(in srgb,var(--muted) 68%,transparent);font-size:.59rem}
+.contact-form{padding:clamp(23px,3vw,36px);border:1px solid color-mix(in srgb,var(--line) 75%,white);border-radius:18px;background:var(--bg);box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px;min-width:0}
+.form-heading{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:12px}
+.form-heading .mono{font-size:.59rem;color:var(--accent)}
+.form-heading h3{font-size:1.15rem;letter-spacing:-.03em;margin:6px 0 0}
+.form-spark{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;background:color-mix(in srgb,var(--accent) 13%,var(--surface));color:var(--accent);font-size:1.3rem}
+.contact-form label{font: .62rem "DM Mono",monospace;letter-spacing:.04em;color:var(--muted);margin-top:4px}
+.contact-form label span{opacity:.7}
+.contact-form input,.contact-form textarea{width:100%;min-width:0;border:1px solid var(--line);border-radius:9px;background:var(--surface);color:var(--text);padding:13px 14px;font: .82rem Manrope,Arial,sans-serif;outline:none;transition:border-color .2s,box-shadow .2s}
+.contact-form input{min-height:47px}
+.contact-form textarea{min-height:126px;resize:vertical}
+.contact-form input:focus,.contact-form textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 13%,transparent)}
+.contact-form input::placeholder,.contact-form textarea::placeholder{color:var(--muted);opacity:.72}
+.form-submit{width:100%;justify-content:center;border:0;margin-top:8px;min-height:48px}
+.form-note{font-size:.55rem;line-height:1.7;color:var(--muted);letter-spacing:.015em;margin:2px 0 0}
+@media(max-width:760px){
+ .contact-section{padding:70px 0}
+ .contact-layout{grid-template-columns:minmax(0,1fr);gap:30px}
+ .contact-copy h2{font-size:clamp(2.7rem,11vw,4.2rem)}
+ .contact-signature{margin-top:32px}
+ .contact-form{padding:23px 19px}
+}
+@media(max-width:390px){
+ .contact-layout{gap:25px}
+ .contact-email{width:100%;padding:12px}
+ .contact-email strong{font-size:.72rem}
+ .contact-form{padding:20px 15px}
+ .form-heading h3{font-size:1rem}
+}
