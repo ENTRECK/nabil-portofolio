@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portofolio digital Nabil Abdillah — siswa PPLG yang tertarik pada web development, game development, dan UI/UX." />
+  <title>Nabil Abdillah — Digital Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Nabil Abdillah home"><span class="brand-mark">N</span><span>NABIL<span class="brand-muted">.DEV</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#about" data-i18n="navAbout">Tentang</a>
+      <a href="#skills" data-i18n="navSkills">Keahlian</a>
+      <a href="#projects" data-i18n="navProjects">Proyek</a>
+      <a href="#experience" data-i18n="navExperience">Pengalaman</a>
+      <a href="#contact" data-i18n="navContact">Kontak</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="languageBtn" aria-label="Ganti bahasa">EN</button>
+      <button class="icon-btn" id="themeBtn" aria-label="Ganti tema">☼</button>
+      <a class="button button-small button-outline" href="#contact" data-i18n="letsTalk">Hubungi Saya ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span><span data-i18n="availability">SISWA PPLG · TERUS BELAJAR & BERKARYA</span></div>
+        <p class="mono kicker">HELLO, WORLD! I'M</p>
+        <h1>Nabil<br><span class="gradient-text">Abdillah.</span></h1>
+        <h2 data-i18n="heroRole">Pelajar PPLG & calon Web Developer</h2>
+        <p class="hero-description" data-i18n="heroDesc">Saya sedang membangun kemampuan di bidang teknologi, pengembangan web, dan desain antarmuka. Saya suka belajar dengan membuat sesuatu yang bisa digunakan.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects" data-i18n="seeWork">Lihat Karya <span>↗</span></a>
+          <a class="text-link" href="#about" data-i18n="moreAbout">Kenali saya <span>↓</span></a><a class="text-link cv-link" href="assets/cv-nabil.pdf" download>Unduh CV ↓</a>
+        </div>
+        <div class="hero-meta"><span class="mono">BASED IN</span><span>Banjarmasin, Indonesia</span><span class="meta-line"></span><span class="mono">XII · PPLG</span></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="visual-grid"></div>
+        <div class="photo-frame">
+          <div class="photo-top"><span class="mono">PROFILE_001.JPG</span><span class="live-dot"></span></div>
+          <img src="assets/profile-photo.webp" alt="Foto profil Nabil Abdillah" />
+          <div class="photo-caption"><span>STUDENT / CREATOR</span><span class="mono">2026</span></div>
+        </div>
+        <div class="floating-tag tag-code"><span class="tag-icon">&lt;/&gt;</span><span><b>CODE</b><small>Build & learn</small></span></div>
+        <div class="floating-tag tag-design"><span class="tag-icon">✳</span><span><b>DESIGN</b><small>Think & create</small></span></div>
+        <div class="hero-orbit"></div>
+      </div>
+      <div class="scroll-note mono">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <section class="section section-wrap" id="about">
+      <div class="section-heading reveal"><p class="mono section-index">01 / ABOUT</p><h2 data-i18n="aboutTitle">Sedikit tentang <span class="gradient-text">saya.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-intro reveal"><p class="large-copy" data-i18n="aboutLead">Saya adalah siswa Program Keahlian <em>Pengembangan Perangkat Lunak dan Gim (PPLG)</em> yang tertarik mempelajari cara teknologi mengubah ide menjadi produk digital.</p><p class="muted" data-i18n="aboutText">Saat ini saya berfokus memperkuat dasar pemrograman, mencoba membuat proyek, dan mengembangkan cara berpikir kreatif serta solutif. Saya percaya proses belajar terbaik datang dari praktik dan konsistensi.</p></div>
+        <div class="about-facts reveal">
+          <div class="fact"><span class="mono">01</span><div><b data-i18n="factSchool">Pendidikan</b><p>SMKN 2 Banjarmasin</p></div></div>
+          <div class="fact"><span class="mono">02</span><div><b data-i18n="factProgram">Program Keahlian</b><p>Pengembangan Perangkat Lunak dan Gim</p></div></div>
+          <div class="fact"><span class="mono">03</span><div><b data-i18n="factInterest">Minat</b><p>Web Development · Game · UI/UX</p></div></div>
+          <div class="fact"><span class="mono">04</span><div><b data-i18n="factFocus">Fokus Saat Ini</b><p>HTML · CSS · JavaScript</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-wrap" id="skills">
+      <div class="section-heading reveal"><p class="mono section-index">02 / SKILLS</p><h2 data-i18n="skillsTitle">Hal yang sedang <span class="gradient-text">saya kuasai.</span></h2><p class="muted" data-i18n="skillsNote">Daftar ini menunjukkan area belajar dan tingkat kemampuan secara realistis.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card reveal"><div class="skill-number mono">01</div><div class="skill-icon">&lt;/&gt;</div><h3>Web Development</h3><p>HTML, CSS, JavaScript</p><div class="skill-level"><span data-i18n="beginner">Pemula</span><span class="level-track"><i style="width:38%"></i></span></div></article>
+        <article class="skill-card reveal"><div class="skill-number mono">02</div><div class="skill-icon">▦</div><h3>UI / UX Design</h3><p>Layout, wireframe, visual design</p><div class="skill-level"><span data-i18n="learning">Belajar</span><span class="level-track"><i style="width:32%"></i></span></div></article>
+        <article class="skill-card reveal"><div class="skill-number mono">03</div><div class="skill-icon">◈</div><h3>Game Development</h3><p>Konsep game, Scratch, game UI</p><div class="skill-level"><span data-i18n="learning">Belajar</span><span class="level-track"><i style="width:35%"></i></span></div></article>
+        <article class="skill-card reveal"><div class="skill-number mono">04</div><div class="skill-icon">⌘</div><h3>Creative Skills</h3><p>Problem solving, teamwork, curiosity</p><div class="skill-level"><span data-i18n="developing">Berkembang</span><span class="level-track"><i style="width:55%"></i></span></div></article>
+      </div>
+    </section>
+
+    <section class="section section-wrap" id="projects">
+      <div class="section-heading project-heading reveal"><div><p class="mono section-index">03 / SELECTED WORK</p><h2 data-i18n="projectsTitle">Eksperimen & <span class="gradient-text">proyek.</span></h2><p class="muted" data-i18n="projectsNote">Ruang untuk menampilkan minimal tiga karya terbaik beserta proses dan kontribusimu.</p></div><div class="project-count mono">03 <span>PROJECT SLOTS</span></div></div>
+      <div class="project-toolbar reveal"><div class="filters" role="group" aria-label="Filter proyek"><button class="filter active" data-filter="all" data-i18n="all">Semua</button><button class="filter" data-filter="web">Web</button><button class="filter" data-filter="game">Game</button><button class="filter" data-filter="ui">UI/UX</button></div><label class="search-box"><span>⌕</span><input id="projectSearch" type="search" placeholder="Cari proyek..." aria-label="Cari proyek"></label></div>
+      <div class="projects-grid" id="projectGrid">
+        <article class="project-card reveal" data-category="web" data-title="Personal Portfolio"><div class="project-art art-one"><span class="art-label mono">WEB / 001</span><div class="browser-window"><div class="browser-dots">● ● ●</div><div class="browser-lines"><i></i><i></i><i></i></div><div class="browser-block"></div></div></div><div class="project-info"><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><h3>Personal Portfolio</h3><p data-i18n="project1">Website untuk memperkenalkan profil, keahlian, dan karya.</p><button class="detail-link" data-project="1" data-i18n="viewDetails">Lihat detail ↗</button></div></article>
+        <article class="project-card reveal" data-category="game" data-title="Maze Adventure"><div class="project-art art-two"><span class="art-label mono">GAME / 002</span><div class="maze-art"><span>↗</span><span>✦</span><span>◆</span></div></div><div class="project-info"><div class="project-tags"><span>GAME</span><span>SCRATCH</span><span>PIXEL ART</span></div><h3>Maze Adventure</h3><p data-i18n="project2">Konsep permainan labirin dengan tantangan dan tampilan sederhana.</p><button class="detail-link" data-project="2" data-i18n="viewDetails">Lihat detail ↗</button></div></article>
+        <article class="project-card reveal" data-category="ui" data-title="Game Menu UI"><div class="project-art art-three"><span class="art-label mono">UI/UX / 003</span><div class="ui-card"><div class="ui-logo">GAME<br><small>MENU</small></div><div class="ui-button"></div><div class="ui-button short"></div><div class="ui-button short"></div></div></div><div class="project-info"><div class="project-tags"><span>UI DESIGN</span><span>FIGMA</span><span>VISUAL</span></div><h3>Game Menu UI</h3><p data-i18n="project3">Eksplorasi rancangan menu awal dan pengalaman pengguna game.</p><button class="detail-link" data-project="3" data-i18n="viewDetails">Lihat detail ↗</button></div></article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden data-i18n="noProjects">Tidak ada proyek yang cocok.</p>
+      <p class="edit-hint mono" data-i18n="editHint">CATATAN: GANTI KONTEN, GAMBAR, LINK DEMO, DAN REPOSITORY DENGAN KARYA ASLIMU.</p>
+    </section>
+
+    <section class="section section-wrap" id="experience">
+      <div class="section-heading reveal"><p class="mono section-index">04 / JOURNEY</p><h2 data-i18n="journeyTitle">Perjalanan <span class="gradient-text">belajar.</span></h2></div>
+      <div class="timeline">
+        <article class="timeline-item reveal"><div class="timeline-date mono">2024 — NOW</div><div class="timeline-content"><span class="timeline-dot"></span><h3>SMKN 2 Banjarmasin</h3><p class="timeline-sub" data-i18n="educationSub">Siswa · Pengembangan Perangkat Lunak dan Gim (PPLG)</p><p class="muted" data-i18n="educationDesc">Mempelajari dasar pengembangan perangkat lunak, logika pemrograman, dan pembuatan produk digital.</p></div></article>
+        <article class="timeline-item reveal"><div class="timeline-date mono">ONGOING</div><div class="timeline-content"><span class="timeline-dot"></span><h3 data-i18n="selfLearning">Independent Learning</h3><p class="timeline-sub" data-i18n="selfLearningSub">Latihan mandiri · Web & game development</p><p class="muted" data-i18n="selfLearningDesc">Membangun kebiasaan belajar melalui latihan coding, eksplorasi desain, dan proyek kecil.</p></div></article>
+      </div>
+      <div class="credentials reveal"><div><p class="mono section-index">EDUCATION & CREDENTIALS</p><h3 data-i18n="credentialsTitle">Pendidikan & sertifikat</h3><p class="muted" data-i18n="credentialsDesc">Tambahkan sertifikat pelatihan, kursus, atau penghargaan yang benar-benar kamu miliki.</p></div><div class="credential-placeholder"><span>＋</span><b data-i18n="addCredential">Tambahkan sertifikat</b><small data-i18n="credentialHint">PDF / gambar yang aman dibagikan</small></div></div>
+    </section>
+
+    <section class="section section-wrap extras">
+      <div class="extras-grid">
+        <div class="extra-panel reveal"><p class="mono section-index">05 / NOTES</p><h2 data-i18n="notesTitle">Catatan <span class="gradient-text">belajar.</span></h2><p class="muted" data-i18n="notesDesc">Bagikan proses belajar, tutorial singkat, atau refleksi dari proyek yang sedang dikerjakan.</p><a class="text-link" href="mailto:hello@example.com?subject=Catatan%20Belajar" data-i18n="writeNote">Tulis catatan pertama ↗</a></div>
+        <div class="extra-panel stats-panel reveal"><p class="mono section-index">AT A GLANCE</p><div class="stat"><strong>03</strong><span data-i18n="statProjects">Slot proyek portofolio</span></div><div class="stat"><strong>04</strong><span data-i18n="statSkills">Area keterampilan</span></div><div class="stat"><strong>∞</strong><span data-i18n="statCuriosity">Rasa ingin tahu</span></div></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact"><div class="section-wrap contact-inner reveal"><p class="mono section-index">06 / CONTACT</p><h2 data-i18n="contactTitle">Punya ide menarik?<br><span class="gradient-text">Mari terhubung.</span></h2><p data-i18n="contactDesc">Saya terbuka untuk diskusi, kolaborasi belajar, dan kesempatan mengembangkan kemampuan.</p><a class="button button-primary" href="mailto:hello@example.com?subject=Halo%20Nabil" data-i18n="emailMe">Kirim Email <span>↗</span></a><div class="social-links"><a href="#" aria-label="GitHub">GitHub ↗</a><a href="#" aria-label="LinkedIn">LinkedIn ↗</a><a href="#" aria-label="Instagram">Instagram ↗</a></div><small class="contact-note mono" data-i18n="replaceContact">GANTI EMAIL DAN TAUTAN SOSIAL DENGAN AKUN PROFESIONALMU.</small></div></section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">N</span><span>NABIL<span class="brand-muted">.DEV</span></span></a><span class="mono">© <span id="year"></span> NABIL ABDILLAH</span><a href="#home" class="back-top" data-i18n="backTop">Kembali ke atas ↑</a></footer>
+
+  <dialog id="projectDialog" class="project-dialog"><button class="dialog-close" id="dialogClose" aria-label="Tutup">×</button><p class="mono section-index" id="dialogIndex">PROJECT DETAILS</p><h2 id="dialogTitle">Project title</h2><p id="dialogDescription"></p><div class="dialog-columns"><div><span class="mono">PROCESS</span><p id="dialogProcess"></p></div><div><span class="mono">TECH STACK</span><p id="dialogStack"></p></div><div><span class="mono">MY ROLE</span><p id="dialogRole"></p></div></div><p class="dialog-reminder" data-i18n="dialogReminder">Lengkapi detail ini dengan proses dan kontribusi yang benar-benar kamu lakukan.</p></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
