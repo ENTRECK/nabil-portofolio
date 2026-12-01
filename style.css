@@ -188,3 +188,104 @@ body{
  .hero-meta{flex-wrap:wrap}
  .filters{flex-wrap:wrap}
 }
+
+/* ===== MOBILE & TABLET USABILITY ===== */
+html, body { max-width:100%; overflow-x:hidden; }
+img { max-width:100%; }
+button, a, input { -webkit-tap-highlight-color:transparent; }
+button, .button, .filter, .detail-link, .icon-btn { touch-action:manipulation; }
+:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+
+@media (max-width:900px) {
+  .section-wrap, .site-footer { width:min(100% - 44px, 720px); }
+  .site-header { padding-inline:22px; }
+  .hero { width:min(100% - 44px, 720px); gap:12px; }
+  .site-header nav { gap:12px; }
+  .site-header nav a { font-size:.72rem; }
+  .about-grid { grid-template-columns:1fr 1fr; gap:28px; }
+  .projects-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .project-card:last-child:nth-child(odd) { grid-column:1 / -1; }
+}
+
+@media (max-width:680px) {
+  html { scroll-padding-top:76px; }
+  .site-header { height:70px; padding-inline:18px; }
+  .brand { font-size:.82rem; }
+  .header-actions { gap:7px; margin-right:10px; }
+  .icon-btn { min-width:40px; min-height:40px; padding:7px; }
+  .menu-toggle { min-width:42px; min-height:42px; }
+  .site-header nav {
+    top:69px; padding:16px 22px 22px; gap:4px;
+    box-shadow:0 18px 28px rgba(0,0,0,.18);
+  }
+  .site-header nav a { display:block; padding:11px 4px; font-size:.9rem; }
+  .section-wrap, .site-footer { width:calc(100% - 36px); }
+  .hero { width:calc(100% - 36px); grid-template-columns:minmax(0,1fr); padding-top:52px; }
+  .hero-copy { min-width:0; }
+  .eyebrow { max-width:100%; font-size:.56rem; letter-spacing:.07em; }
+  .hero h1 { font-size:clamp(3.6rem,16vw,5.8rem); overflow-wrap:anywhere; }
+  .hero h2 { font-size:1rem; }
+  .hero-description { font-size:.88rem; }
+  .hero-actions { flex-wrap:wrap; gap:16px; }
+  .hero-meta { gap:9px; margin-top:34px; }
+  .hero-visual { min-height:420px; width:100%; margin-top:12px; }
+  .photo-frame { width:min(260px,72vw); }
+  .photo-frame img { height:310px; }
+  .hero-orbit { width:min(340px,90vw); height:min(340px,90vw); }
+  .floating-tag { padding:10px 12px; }
+  .tag-code { left:0; }
+  .tag-design { right:0; }
+  .section { padding:70px 0; }
+  .section-heading h2, .extra-panel h2 { font-size:clamp(2rem,9vw,3rem); }
+  .about-grid, .extras-grid { grid-template-columns:minmax(0,1fr); gap:25px; }
+  .large-copy { font-size:1.15rem; }
+  .skills-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .skill-card { min-width:0; padding:17px 13px; }
+  .project-heading { flex-wrap:wrap; }
+  .project-count { font-size:1.8rem; }
+  .project-toolbar { width:100%; }
+  .filters { width:100%; flex-wrap:wrap; }
+  .filter { min-height:40px; padding:8px 13px; }
+  .search-box { min-height:42px; }
+  .projects-grid { grid-template-columns:minmax(0,1fr); }
+  .project-card:last-child:nth-child(odd) { grid-column:auto; }
+  .project-art { height:205px; }
+  .timeline-item { grid-template-columns:minmax(0,1fr); gap:8px; }
+  .timeline-date { font-size:.68rem; }
+  .credentials { padding:22px 18px; }
+  .credential-placeholder { min-width:0; }
+  .extra-panel { padding:24px 20px; }
+  .contact-section { padding:68px 0; }
+  .contact-inner h2 { font-size:clamp(2.7rem,12vw,4.3rem); }
+  .contact-section::after { right:-18vw; font-size:16rem; }
+  .site-footer { padding:22px 0; gap:14px; }
+  .site-footer .mono { width:100%; order:3; }
+  .project-dialog { width:calc(100% - 28px); max-width:560px; max-height:85dvh; overflow:auto; padding:25px 19px; }
+  .dialog-columns { grid-template-columns:minmax(0,1fr); }
+}
+
+@media (max-width:390px) {
+  .section-wrap, .site-footer, .hero { width:calc(100% - 28px); }
+  .site-header { padding-inline:14px; }
+  .brand { gap:7px; font-size:.75rem; }
+  .brand-mark { width:32px; height:32px; }
+  .header-actions { margin-right:5px; gap:5px; }
+  .icon-btn { min-width:36px; min-height:38px; }
+  .eyebrow { font-size:.5rem; }
+  .hero h1 { font-size:clamp(3.25rem,15vw,4.5rem); }
+  .hero-visual { min-height:380px; }
+  .photo-frame { width:225px; }
+  .photo-frame img { height:275px; }
+  .hero-orbit { width:290px; height:290px; }
+  .floating-tag { gap:7px; padding:8px 9px; }
+  .floating-tag b { font-size:.6rem; }
+  .floating-tag small { font-size:.52rem; }
+  .skills-grid { grid-template-columns:minmax(0,1fr); }
+  .skill-card { min-height:190px; }
+  .hero-actions .button { padding:12px 14px; }
+  .cv-link { padding-left:0; border-left:0; }
+}
+
+@media (hover:none) {
+  .button:hover, .skill-card:hover, .project-card:hover { transform:none; }
+}
